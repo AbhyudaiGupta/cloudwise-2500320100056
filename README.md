@@ -141,7 +141,7 @@ Open `http://localhost:3000`.
 - **Live Demo:** https://cloudwisenew.vercel.app/
 - **Health Endpoint:** https://cloudwisenew.vercel.app/health
 - **GitHub Repository:** https://github.com/AbhyudaiGupta/cloudwise-2500320100056
-- **Demo Video (2–3 min):** `REPLACE_WITH_UNLISTED_YOUTUBE_OR_DRIVE_URL`
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/16UyIK7rj4mKoOdRGN9CWxp-VDK80VRph/view?usp=sharing
 
 ---
 
