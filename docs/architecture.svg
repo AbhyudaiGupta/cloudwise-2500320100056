@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="1100" height="620" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="620" fill="url(#bgGrad)" rx="16"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1100" height="74" fill="url(#headerGrad)"/>
+  <text x="36" y="34" fill="#ffffff" font-size="22" font-weight="800">CloudWise — Cloud Architecture Diagram</text>
+  <text x="36" y="56" fill="#bfdbfe" font-size="13">Problem 2 · Cloud Hackathon 2026 (25VA302) · Abhyudai Gupta (2500320100056, CSE 11) · Public Cloud · Stateless &amp; Zero-Cost</text>
+
+  <!-- Client Box -->
+  <rect x="40" y="190" width="180" height="170" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+  <rect x="40" y="190" width="180" height="34" rx="12" fill="#334155"/>
+  <rect x="40" y="210" width="180" height="14" fill="#334155"/>
+  <text x="130" y="212" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Client Layer</text>
+  <text x="130" y="256" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Web Browser</text>
+  <text x="130" y="278" text-anchor="middle" fill="#475569" font-size="12">Startups, Students,</text>
+  <text x="130" y="294" text-anchor="middle" fill="#475569" font-size="12">Evaluators (HTTPS)</text>
+  <rect x="64" y="314" width="132" height="28" rx="6" fill="#f1f5f9"/>
+  <text x="130" y="332" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">PDF Print · JSON API</text>
+
+  <!-- Vercel Container -->
+  <rect x="285" y="106" width="445" height="350" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="305" y="132" fill="#1d4ed8" font-size="14" font-weight="800">Vercel Hobby (Free Tier) — PaaS / Serverless</text>
+  <text x="305" y="149" fill="#475569" font-size="11">Single Next.js Deployment · Auto-scales on demand · Zero cold disk state</text>
+
+  <!-- Frontend -->
+  <rect x="312" y="170" width="185" height="150" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="404" y="196" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Frontend (Next.js UI)</text>
+  <text x="404" y="218" text-anchor="middle" fill="#334155" font-size="11.5">/  Workload Advisor</text>
+  <text x="404" y="236" text-anchor="middle" fill="#334155" font-size="11.5">/scenarios  Saved List</text>
+  <text x="404" y="254" text-anchor="middle" fill="#334155" font-size="11.5">/scenario/{id}  Share Link</text>
+  <text x="404" y="272" text-anchor="middle" fill="#334155" font-size="11.5">/compare  Side-by-Side</text>
+  <text x="404" y="290" text-anchor="middle" fill="#334155" font-size="11.5">/how-we-decide  Rules</text>
+  <text x="404" y="308" text-anchor="middle" fill="#64748b" font-size="10.5">Charts: Chart.js</text>
+
+  <!-- Backend API -->
+  <rect x="520" y="170" width="185" height="150" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8"/>
+  <text x="612" y="196" text-anchor="middle" fill="#4338ca" font-size="13" font-weight="700">Serverless API Layer</text>
+  <text x="612" y="218" text-anchor="middle" fill="#334155" font-size="11">GET /health</text>
+  <text x="612" y="236" text-anchor="middle" fill="#334155" font-size="11">GET /api/config</text>
+  <text x="612" y="254" text-anchor="middle" fill="#334155" font-size="11">POST /api/estimate</text>
+  <text x="612" y="272" text-anchor="middle" fill="#334155" font-size="11">GET/POST /api/scenarios</text>
+  <text x="612" y="290" text-anchor="middle" fill="#334155" font-size="11">GET/DEL /api/scenarios/[id]</text>
+  <text x="612" y="308" text-anchor="middle" fill="#64748b" font-size="10.5">Stateless Route Handlers</text>
+
+  <!-- Core Config & Engine -->
+  <rect x="312" y="346" width="393" height="84" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="508" y="370" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="700">Deterministic Core Engine &amp; Config</text>
+  <text x="508" y="390" text-anchor="middle" fill="#475569" font-size="11">src/config/cloudwise.js  ·  Single Source of Truth (Rate Card &amp; Parameters)</text>
+  <text x="508" y="408" text-anchor="middle" fill="#475569" font-size="11">src/lib/advisor.js  ·  Recommendation, Costing, Elasticity, Mixed Plan, Break-Even</text>
+
+  <!-- Database Layer -->
+  <rect x="800" y="160" width="255" height="175" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2.2"/>
+  <rect x="800" y="160" width="255" height="36" rx="12" fill="#059669"/>
+  <rect x="800" y="182" width="255" height="14" fill="#059669"/>
+  <text x="927" y="183" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Database Layer (Managed PaaS)</text>
+  <text x="927" y="222" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Neon / Supabase PostgreSQL</text>
+  <text x="927" y="242" text-anchor="middle" fill="#475569" font-size="11.5">Free Tier · Serverless Postgres</text>
+  <rect x="822" y="256" width="211" height="60" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="927" y="276" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="700">Table: scenarios</text>
+  <text x="927" y="294" text-anchor="middle" fill="#065f46" font-size="10.5">id, title, description,</text>
+  <text x="927" y="308" text-anchor="middle" fill="#065f46" font-size="10.5">workload (JSONB), result (JSONB)</text>
+
+  <!-- GitHub / CI/CD -->
+  <rect x="800" y="368" width="255" height="90" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <text x="927" y="395" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">GitHub (SaaS) — Source &amp; CI/CD</text>
+  <text x="927" y="416" text-anchor="middle" fill="#475569" font-size="11.5">Public repo · Git push triggers</text>
+  <text x="927" y="434" text-anchor="middle" fill="#475569" font-size="11.5">Vercel build + VERCEL_GIT_COMMIT_SHA</text>
+
+  <!-- Object storage note -->
+  <rect x="40" y="405" width="180" height="53" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="130" y="427" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700">Object Storage</text>
+  <text x="130" y="445" text-anchor="middle" fill="#64748b" font-size="11">Not required for Problem 2</text>
+
+  <!-- Env vars & Security strip -->
+  <rect x="40" y="492" width="1015" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="64" y="518" fill="#0f172a" font-size="13" font-weight="800">Cloud Security, Config &amp; Zero-Cost Guarantees</text>
+  <text x="64" y="542" fill="#334155" font-size="12">• Secrets live ONLY in Vercel Environment Variables: DATABASE_URL, ROLL_NO (listed in .env.example as names only)</text>
+  <text x="64" y="562" fill="#334155" font-size="12">• Stateless design: no local disk writes or in-memory persistence; redeploying or restarting loses zero saved scenarios</text>
+  <text x="720" y="542" fill="#059669" font-size="12" font-weight="700">✓ Cost: ₹0 / month (Free Tiers)</text>
+  <text x="720" y="562" fill="#059669" font-size="12" font-weight="700">✓ No credit/debit card entered</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="265" x2="306" y2="265" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="262" y="256" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600">HTTPS</text>
+
+  <line x1="497" y1="245" x2="516" y2="245" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="612" y1="320" x2="612" y2="342" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="705" y1="248" x2="794" y2="248" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="738" y="224" width="54" height="18" rx="4" fill="#f8fafc"/>
+  <text x="765" y="237" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600">TLS / SQL</text>
+
+  <path d="M 800 412 L 732 412" stroke="#475569" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+  <rect x="735" y="390" width="60" height="17" rx="4" fill="#f8fafc"/>
+  <text x="765" y="402" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Auto-deploy</text>
+</svg>
