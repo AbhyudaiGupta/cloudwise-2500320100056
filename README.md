@@ -138,8 +138,8 @@ Open `http://localhost:3000`.
 
 ## 7. Important Links
 
-- **Live Demo:** https://cloudwise-sand.vercel.app/
-- **Health Endpoint:** https://cloudwise-sand.vercel.app/health
+- **Live Demo:** https://cloudwisenew.vercel.app/
+- **Health Endpoint:** https://cloudwisenew.vercel.app/health
 - **GitHub Repository:** https://github.com/AbhyudaiGupta/cloudwise-2500320100056
 - **Demo Video (2–3 min):** `REPLACE_WITH_UNLISTED_YOUTUBE_OR_DRIVE_URL`
 
